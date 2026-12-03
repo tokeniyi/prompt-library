@@ -20,7 +20,7 @@ The goal is to keep prompts **organized, reusable, understandable, and easy to i
 
 1. Browse the category that matches your task.
 2. Open a prompt and read its intended use and requirements.
-3. Copy it into your AI tool.
+3. Copy the prompt into your AI tool.
 4. Replace placeholders such as `[PROJECT]`, `[REPOSITORY]`, or `[CONTEXT]` with your actual details.
 5. Adapt the prompt when the task requires additional constraints.
 
@@ -37,13 +37,14 @@ A useful prompt should:
 
 ## Adding a prompt
 
-Use the structure in [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) when adding a new prompt.
+Use [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) when adding a new prompt.
 
 - Put each prompt in the most relevant category.
 - Use a descriptive filename in lowercase kebab-case.
 - Explain when to use it and what information the user must provide.
 - Keep prompts tool-agnostic unless a prompt genuinely depends on a specific tool.
 - Update this README if you add a new category.
+- See [docs/README.md](docs/README.md) for repository documentation and contribution conventions.
 
 ## Repository structure
 
@@ -51,8 +52,13 @@ Use the structure in [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) when adding a new 
 prompt-library/
 ├── README.md
 ├── PROMPT_TEMPLATE.md
+├── docs/
+│   └── README.md
 └── prompts/
     ├── software-development/
+    │   ├── README.md
+    │   ├── terminal-aware-rendering.md
+    │   └── markdown-display-controls.md
     ├── ai-ml/
     ├── research-learning/
     ├── automation-agents/

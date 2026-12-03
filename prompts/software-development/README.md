@@ -1,12 +1,22 @@
 # Software Development
 
-Prompts for implementing, debugging, reviewing, testing, and documenting software systems.
+Prompts for working reliably in existing software projects. They are designed for coding agents and reviewers that need to understand the repository before changing it.
 
-## Prompts
+## Prompt index
 
-| Prompt | Use case |
+| Prompt | Use it for |
 |---|---|
-| [Terminal-Aware Rendering](terminal-aware-rendering.md) | Make CLI output adapt to terminal dimensions, color support, redirected output, and platform behavior. |
-| [Markdown Display Controls](markdown-display-controls.md) | Add `/markdown on` and `/markdown off` runtime controls to a CLI application. |
+| [Repository-Aware Feature Implementation](repo-aware-feature-implementation.md) | Inspecting an existing codebase, planning a feature, implementing it, and verifying acceptance criteria. |
+| [Production-Grade Code Review](production-grade-code-review.md) | Evidence-based, review-only analysis of correctness, security, reliability, performance, and maintainability. |
+| [Root-Cause Debugging and Regression Isolation](root-cause-debugging.md) | Reproducing bugs, testing hypotheses, establishing root cause, and preventing regressions. |
 
-Use [PROMPT_TEMPLATE.md](../../PROMPT_TEMPLATE.md) when adding new prompts.
+## Recommended workflow
+
+For a new feature, start with **Repository-Aware Feature Implementation**. Once the work is ready, use **Production-Grade Code Review** as an independent review. When behavior is already failing and the cause is unclear, use **Root-Cause Debugging** before making speculative changes.
+
+## General guidance
+
+- Give the agent repository access and point it to the relevant issue, requirements, or acceptance criteria.
+- Ask it to inspect the current branch, working tree, instructions, and existing implementation before editing.
+- Keep implementation, review-only, and debugging tasks distinct.
+- Require exact verification commands and observed results. A written claim that tests passed is not evidence.

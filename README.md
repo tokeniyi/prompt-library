@@ -42,14 +42,14 @@ A useful prompt should:
 
 ## Adding a prompt
 
-Use the structure in [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) when adding a new prompt.
+Use [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) when adding a new prompt.
 
 - Put each prompt in the most relevant category.
 - Use a descriptive filename in lowercase kebab-case.
 - Explain when to use it and what information the user must provide.
 - Keep prompts tool-agnostic unless a prompt genuinely depends on a specific tool.
-- Include a clear operating procedure and output contract for agentic tasks.
-- Update the relevant category README and this README when the collection changes materially.
+- Update this README if you add a new category.
+- See [docs/README.md](docs/README.md) for repository documentation and contribution conventions.
 
 ## Repository structure
 
@@ -57,8 +57,13 @@ Use the structure in [PROMPT_TEMPLATE.md](PROMPT_TEMPLATE.md) when adding a new 
 prompt-library/
 ├── README.md
 ├── PROMPT_TEMPLATE.md
+├── docs/
+│   └── README.md
 └── prompts/
     ├── software-development/
+    │   ├── README.md
+    │   ├── terminal-aware-rendering.md
+    │   └── markdown-display-controls.md
     ├── ai-ml/
     ├── research-learning/
     ├── automation-agents/

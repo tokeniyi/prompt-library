@@ -8,7 +8,7 @@ The goal is to keep prompts **organized, reusable, understandable, and easy to i
 
 | Category | What belongs here | Starter prompts |
 |---|---|---:|
-| [Software Development](prompts/software-development/) | Coding, debugging, code review, architecture, testing, Git and documentation | 3 |
+| [Software Development](prompts/software-development/) | Coding, debugging, code review, architecture, testing, Git and documentation | 4 |
 | [AI & Machine Learning](prompts/ai-ml/) | LLMs, RAG, model development, evaluation and ML workflows | 3 |
 | [Research & Learning](prompts/research-learning/) | Technical research, explanations, study plans and learning workflows | 3 |
 | [Automation & Agents](prompts/automation-agents/) | AI agents, workflows, tool use and process automation | 3 |
@@ -16,7 +16,7 @@ The goal is to keep prompts **organized, reusable, understandable, and easy to i
 | [Productivity & Planning](prompts/productivity-planning/) | Planning, organization, task breakdown and personal workflows | 3 |
 | [Meta Prompts](prompts/meta-prompts/) | Prompts that configure, guide or improve how an AI assistant operates | 3 |
 
-**Current collection:** 21 reusable prompts across 7 categories. Each category README is an index with guidance on choosing the right prompt.
+**Current collection:** 22 reusable prompts across 7 categories. Each category README is an index with guidance on choosing the right prompt.
 
 ## How to use this repository
 
@@ -63,7 +63,8 @@ prompt-library/
     ├── software-development/
     │   ├── README.md
     │   ├── terminal-aware-rendering.md
-    │   └── markdown-display-controls.md
+    │   ├── markdown-display-controls.md
+    │   └── dependency-stabilization-before-feature-work.md
     ├── ai-ml/
     ├── research-learning/
     ├── automation-agents/
